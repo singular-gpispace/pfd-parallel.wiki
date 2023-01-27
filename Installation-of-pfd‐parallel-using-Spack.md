@@ -16,17 +16,8 @@ Note, this needs to be set again if you open a new terminal session (preferably 
 
 We first give a short acoount on how to install Spack for use in our setting.
 
-[[Install Spack]]
+[[Installation of Spack]]
 
-### How to uninstall Spack
-Note that Spack can be uninstalled by just deleting its directory and its configuration files. Be CAREFUL to do that, since it will delete your Spack setup. Typically you do NOT want to do that now, so the code is commented out. It can be useful if your Spack installation is broken:
-
-```bash
-#cd
-#rm -rf $software_ROOT/spack/
-#rm -rf .spack
-
-```
 
 ## Install pfd-parallel
 
