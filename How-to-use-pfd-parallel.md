@@ -131,7 +131,7 @@ parallel_pfd( entries
 
 The results can then be found in the directory `$software_ROOT/results`. Note that if an output file already exist, the respective computation will not be repeated to allow for restartability. The Singular command returns a list of strings providing information about whether the computation was successful, or was skipped since the result file is already there. After the above run, the output directory contains for each individual computation output files in the requested formats. 
 
-## Configuration options for pfd_parallel
+## Configuration options for pfd-parallel
 
 * Output formats (to be specified in the field pfdconfig.options.outputformat as list of strings allowing for multiple output formats):
   * ssi      
