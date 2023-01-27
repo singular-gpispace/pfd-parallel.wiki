@@ -40,11 +40,11 @@ We also provide an instruction for a manual installation of all components, whic
 
 [[Appendix: Manual installation from sources]]
 
-## Example
+## Example and user guide
 
 We provide an example how to use pfd-parallel. We also discuss the options of the implementation, e.g. input formats, output formats, choice of parallelization strategy, and algorithmic options available. In the appendix section, we provide some scripts which are useful to run computations in an automatic manner.
 
-**[[Example how to use pfd parallel]]**
+**[[How to use pfd parallel]]**
 
 [[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
