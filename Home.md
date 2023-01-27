@@ -36,7 +36,7 @@ some of their dependencies and the project code itself. The preferable way is th
 care of all dependencies automatically. 
 We also provide an instruction for a manual installation of all components, which can be used in case the installation with Spack is not possible on the target system.
 
-**[[Installation of pfd parallel using Spack]]**
+**[[Installation of pfd‐parallel using Spack]]**
 
 [[Appendix: Manual installation from sources]]
 
@@ -44,7 +44,7 @@ We also provide an instruction for a manual installation of all components, whic
 
 We provide an example how to use pfd-parallel. We also discuss the options of the implementation, e.g. input formats, output formats, choice of parallelization strategy, and algorithmic options available. In the appendix section, we provide some scripts which are useful to run computations in an automatic manner.
 
-**[[How to use pfd parallel]]**
+**[[How to use pfd‐parallel]]**
 
 [[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
