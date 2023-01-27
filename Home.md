@@ -1,5 +1,7 @@
 # pfd‐parallel: Massively‐Parallel Partial Fraction Decomposition
 
+## Overview
+
 This package provide a massively parallel framework for partial fraction decomposition of
 rational functions based on the [Singular/GPI-Space framework](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/).
 
@@ -27,12 +29,22 @@ implemented primarily by Lukas Ristau.
 Since most useful in applications in high energy physics, the main function of our framework applies the partial fraction decoposition
 function to a specified subset of entries of a two-dimensional array of rational functions.
 
+## Installation
+
 To use the framework, it is required to install Singular, GPI-Space,
 some of their dependencies and the project code itself. The preferable way is the use the supercomputing package manager Spack, which will take
 care of all dependencies automatically. 
 We also provide an instruction for a manual installation of all components, which can be used in case the installation with Spack is not possible on the target system.
 
-[[Installation of pfd parallel using Spack]]
+**[[Installation of pfd parallel using Spack]]**
+
+[[Appendix: Manual installation from sources]]
+
+## Example
+
+**[[Example how to use pfd parallel]]**
+
+[[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
 
 
