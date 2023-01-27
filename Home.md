@@ -28,8 +28,12 @@ Since most useful in applications in high energy physics, the main function of o
 function to a specified subset of entries of a two-dimensional array of rational functions.
 
 To use the framework, it is required to install Singular, GPI-Space,
-some of their dependencies and the project code itself. In the following we provide two different
-ways of installation. The preferable way is the use the supercomputing package manager Spack, which will take
+some of their dependencies and the project code itself. The preferable way is the use the supercomputing package manager Spack, which will take
 care of all dependencies automatically. 
-The second way is a manual installation of a components, which can be used in case the installation with Spack is not possible on the target system.
+We also provide an instruction for a manual installation of all components, which can be used in case the installation with Spack is not possible on the target system.
+
+[[Installation of pfd parallel using Spack]]
+
+
+
 
