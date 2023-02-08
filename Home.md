@@ -9,8 +9,8 @@ Our implementation is based on a combination of the following two algorithms:
 
 1) the approach described in the paper
 
-Janko Boehm, Marcel Wittmann, Zihao Wu, Yingxuan Xu, and Yang Zhang:
-IBP reduction coefficients made simple, JHEP 12 (2020) 054,
+[Janko Boehm, Marcel Wittmann, Zihao Wu, Yingxuan Xu, and Yang Zhang:
+IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.springer.com/article/10.1007/JHEP12(2020)054#citeas)
 
 which has been implemened in [Singular](https://www.singular.uni-kl.de) in the library
 [pfd.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/pfd.lib).
