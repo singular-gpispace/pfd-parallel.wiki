@@ -81,21 +81,15 @@ and the paper describing the algorithm
   ```bash
   @article{pfd,
 	author = {Boehm, Janko and Wittmann, Marcel and Wu, Zihao and Xu, Yingxuan and Zhang, Yang},
-	da = {2020/12/09},
-	date-added = {2023-02-08 14:08:48 +0100},
-	date-modified = {2023-02-08 14:08:48 +0100},
 	doi = {10.1007/JHEP12(2020)054},
-	id = {Boehm2020},
 	isbn = {1029-8479},
 	journal = {Journal of High Energy Physics},
 	number = {12},
 	pages = {54},
 	title = {IBP reduction coefficients made simple},
-	ty = {JOUR},
 	url = {https://doi.org/10.1007/JHEP12(2020)054},
 	volume = {2020},
-	year = {2020},
-	Bdsk-Url-1 = {https://doi.org/10.1007/JHEP12(2020)054}}
+	year = {2020}}
   ```
 
 ## Funding
