@@ -76,11 +76,12 @@ and, as applicable, the papers describing the algorithms which have been used
 
   ```bash
   J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, 
-  JHEP (2020) 54, 39 pp, doi:10.1007/JHEP12(2020)054
+  JHEP (2020) 54, 39 pp, doi:10.1007/JHEP12(2020)054.
   ```
 
   ```bash
-  M. Heller, A. von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174
+  M. Heller, A. von Manteuffel: MultivariateApart: Generalized partial fractions, 
+  Comput. Phys. Commun. 271 (2022) 108174.
   ```
 
 * Bibtex Format:
@@ -97,6 +98,19 @@ and, as applicable, the papers describing the algorithms which have been used
 	url = {https://doi.org/10.1007/JHEP12(2020)054},
 	volume = {2020},
 	year = {2020}}
+  ```
+
+  ```bash
+  @article{MultivariateApart,
+        title = {MultivariateApart: Generalized partial fractions},
+        journal = {Computer Physics Communications},
+        volume = {271},
+        pages = {108174},
+        year = {2022},
+        issn = {0010-4655},
+        doi = {https://doi.org/10.1016/j.cpc.2021.108174},
+        url = {https://www.sciencedirect.com/science/article/pii/S0010465521002861},
+        author = {Matthias Heller and Andreas {von Manteuffel}}}
   ```
 
 ## Funding
