@@ -55,7 +55,7 @@ If you use pfd-parallel in your research, please cite the software package:
 * Bibitem Format:
 
   ```bash
-  D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [https://github.com/singular-gpispace/pfd-parallel](https://github.com/singular-gpispace/pfd-parallel) (2022). 
+  D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, https://github.com/singular-gpispace/pfd-parallel (2022). 
   ```
 
 * Bibtex Format:
@@ -73,7 +73,7 @@ and, as applicable, the papers describing the algorithms which have been used
 * Bibitem Format:
 
   ```bash
-  J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp [https://doi.org/10.1007/JHEP12(2020)054](https://doi.org/10.1007/JHEP12(2020)054)
+  J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp, doi:10.1007/JHEP12(2020)054
   ```
 
   ```bash
