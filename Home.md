@@ -17,7 +17,7 @@ IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.
 
 2) the MultivariateApart algorithm described in the paper
 
-   [Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861).
+   [M. Heller, A. von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861).
 
 Although applicable in general, its primary aim is the partial fraction
 decomposition of integration-by-parts coefficients and amplitudes in high energy physics.
