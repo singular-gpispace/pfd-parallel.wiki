@@ -5,26 +5,23 @@
 This package provide a massively parallel framework for partial fraction decomposition of
 rational functions based on the [Singular/GPI-Space framework](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/).
 
-Our implementation is based on a combination of the following two algorithms:
+The implementation is based on a combination of the following two algorithms:
 
-1) the approach described in the paper
-
-[Janko Boehm, Marcel Wittmann, Zihao Wu, Yingxuan Xu, and Yang Zhang:
+1) our approach based on Leinartas' method as described in the paper
+   [Janko Boehm, Marcel Wittmann, Zihao Wu, Yingxuan Xu, and Yang Zhang:
 IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.springer.com/article/10.1007/JHEP12(2020)054#citeas)
 
-which has been implemened in [Singular](https://www.singular.uni-kl.de) in the library
-[pfd.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/pfd.lib).
+   which has first been implemened in [Singular](https://www.singular.uni-kl.de) in the library
+   [pfd.lib](https://github.com/Singular/Singular/blob/spielwiese/Singular/LIB/pfd.lib), and the
 
-2) MultivariateApart algorithm
-
-Matthias Heller, Andreas von Manteuffel, Comput.Phys.Commun. 271 (2022) 108174 
+2) the MultivariateApart algorithm described in the paper
+   [Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861).
 
 Although applicable in general, its primary aim is the partial fraction
-decomposition of integration-by-parts coefficients in high energy physics.
+decomposition of integration-by-parts coefficients and amplitudes in high energy physics.
 
-Our package relies on code developed in the  repository
-[framework](https://github.com/singular-gpispace/framework)
-implemented primarily by Lukas Ristau.
+Our package relies on the Singular/GPI-Space framework
+[framework](https://github.com/singular-gpispace/framework).
 
 Since most useful in applications in high energy physics, the main function of our framework applies the partial fraction decoposition
 function to a specified subset of entries of a two-dimensional array of rational functions.
