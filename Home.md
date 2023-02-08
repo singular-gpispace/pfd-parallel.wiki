@@ -9,7 +9,7 @@ The implementation is based on a combination of the following two algorithms:
 
 1) our approach based on Leinartas' method as described in the paper
 
-   [Janko Boehm, Marcel Wittmann, Zihao Wu, Yingxuan Xu, and Yang Zhang:
+   [J. Boehm, M. Wittmann, Z. Wu, Y. Xu, and Y. Zhang:
 IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.springer.com/article/10.1007/JHEP12(2020)054#citeas)
 
    which has first been implemened in [Singular](https://www.singular.uni-kl.de) in the library
@@ -17,7 +17,7 @@ IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.
 
 2) the MultivariateApart algorithm described in the paper
 
-   [M. Heller, A. von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861).
+   [M. Heller and A. von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861).
 
 Although applicable in general, its primary aim is the partial fraction
 decomposition of integration-by-parts coefficients and amplitudes in high energy physics.
@@ -77,7 +77,7 @@ and, as applicable, the papers describing the algorithms which have been used
   ```
 
   ```bash
-  Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174
+  M. Heller, A. von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174
   ```
 
 * Bibtex Format:
