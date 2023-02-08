@@ -68,13 +68,18 @@ If you use pfd-parallel in your research, please cite the software package:
 	year = {2022}}
   ```
 
-and the paper describing the algorithm
+and, as applicable, the papers describing the algorithms which have been used
 
 * Bibitem Format:
 
   ```bash
   J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp [https://doi.org/10.1007/JHEP12(2020)054](https://doi.org/10.1007/JHEP12(2020)054)
   ```
+
+  ```bash
+  [Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861)
+  ```
+
 * Bibtex Format:
 
   ```bash
