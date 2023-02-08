@@ -86,10 +86,9 @@ the corresponding paper
   @misc{pfd,
 	author = {Boehm, Janko and Heymann, Murray and Ma, Rourou and Rahn, Mirko and Ristau, Lukas and Wittmann, Marcel and Wu, Zihao and Zhang, Yang},
 	title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
-	url = {https://github.com/singular-gpispace/pfd-parallel},
+	url = {https://arxiv.org/abs/2104.06866},
 	year = {2022}}
   ```
-
 
 and, as applicable, the papers describing the algorithms which have been used
 
