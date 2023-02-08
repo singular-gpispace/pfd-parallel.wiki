@@ -53,17 +53,31 @@ We provide an example how to use pfd-parallel. We also discuss the options of th
 
 If you use pfd-parallel in your research, please cite the software package:
 
-D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [https://github.com/singular-gpispace/pfd-parallel](https://github.com/singular-gpispace/pfd-parallel) (2022). 
+* Bibitem Format:
 
-and the paper describing the algorithm:
+  ```bash
+  D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [https://github.com/singular-gpispace/pfd-parallel](https://github.com/singular-gpispace/pfd-parallel) (2022). 
+  ```
 
-* Citation:
+* Bibtex Format:
+
+  ```bash
+  @misc{pfd,
+	author = {Boehm, Janko and Heymann, Murray and Ma, Rourou and Rahn, Mirko and Ristau, Lukas and Wittmann, Marcel and Wu, Zihao and Zhang, Yang},
+	title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
+	url = {https://github.com/singular-gpispace/pfd-parallel},
+	year = {2022}
+  ```
+
+and the paper
+
+* Bibitem Format:
 
   ```bash
   Boehm, J., Wittmann, M., Wu, Z. et al. IBP reduction coefficients made simple. J. High Energ. Phys. 2020, 54 (2020). https://doi.org/10.1007/JHEP12(2020)054
   J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp
   ```
-* Bibtex:
+* Bibtex Format:
 
   ```bash
   @article{pfd,
