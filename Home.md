@@ -74,8 +74,7 @@ and the paper
 * Bibitem Format:
 
   ```bash
-  Boehm, J., Wittmann, M., Wu, Z. et al. IBP reduction coefficients made simple. J. High Energ. Phys. 2020, 54 (2020). https://doi.org/10.1007/JHEP12(2020)054
-  J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp
+  J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp [https://doi.org/10.1007/JHEP12(2020)054](https://doi.org/10.1007/JHEP12(2020)054)
   ```
 * Bibtex Format:
 
