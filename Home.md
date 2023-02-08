@@ -57,6 +57,30 @@ D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, 
 
 and the paper
 
+
+
+@article{pfd,
+	abstract = {We present an efficient method to shorten the analytic integration-by-parts (IBP) reduction coefficients of multi-loop Feynman integrals. For our approach, we develop an improved version of Leinartas'multivariate partial fraction algorithm, and provide a modern implementation based on the computer algebra system Singular. Furthermore, we observe that for an integral basis with uniform transcendental (UT) weights, the denominators of IBP reduction coefficients with respect to the UT basis are either symbol letters or polynomials purely in the spacetime dimension D. With a UT basis, the partial fraction algorithm is more efficient both with respect to its performance and the size reduction. We show that in complicated examples with existence of a UT basis, the IBP reduction coefficients size can be reduced by a factor of as large as ∼100. We observe that our algorithm also works well for settings without a UT basis.},
+
+```bash
+	author = {Boehm, Janko and Wittmann, Marcel and Wu, Zihao and Xu, Yingxuan and Zhang, Yang},
+	da = {2020/12/09},
+	date-added = {2023-02-08 14:08:48 +0100},
+	date-modified = {2023-02-08 14:08:48 +0100},
+	doi = {10.1007/JHEP12(2020)054},
+	id = {Boehm2020},
+	isbn = {1029-8479},
+	journal = {Journal of High Energy Physics},
+	number = {12},
+	pages = {54},
+	title = {IBP reduction coefficients made simple},
+	ty = {JOUR},
+	url = {https://doi.org/10.1007/JHEP12(2020)054},
+	volume = {2020},
+	year = {2020},
+	Bdsk-Url-1 = {https://doi.org/10.1007/JHEP12(2020)054}}
+```
+
 D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [arXiv:2104.06866](https://arxiv.org/abs/2104.06866) (2022)
 
 ## Funding
