@@ -62,12 +62,11 @@ and the paper describing the algorithm:
   ```bash
   Boehm, J., Wittmann, M., Wu, Z. et al. IBP reduction coefficients made simple. J. High Energ. Phys. 2020, 54 (2020). https://doi.org/10.1007/JHEP12(2020)054
   J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp
-```
+  ```
+* Bibtex:
 
-* Bibtex
-
-```bash
-@article{pfd,
+  ```bash
+  @article{pfd,
 	author = {Boehm, Janko and Wittmann, Marcel and Wu, Zihao and Xu, Yingxuan and Zhang, Yang},
 	da = {2020/12/09},
 	date-added = {2023-02-08 14:08:48 +0100},
@@ -84,7 +83,7 @@ and the paper describing the algorithm:
 	volume = {2020},
 	year = {2020},
 	Bdsk-Url-1 = {https://doi.org/10.1007/JHEP12(2020)054}}
-```
+  ```
 
 ## Funding
 
