@@ -66,10 +66,10 @@ If you use pfd-parallel in your research, please cite the software package:
 	author = {Boehm, Janko and Heymann, Murray and Ma, Rourou and Rahn, Mirko and Ristau, Lukas and Wittmann, Marcel and Wu, Zihao and Zhang, Yang},
 	title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
 	url = {https://github.com/singular-gpispace/pfd-parallel},
-	year = {2022}
+	year = {2022}}
   ```
 
-and the paper
+and the paper describing the algorithm
 
 * Bibitem Format:
 
