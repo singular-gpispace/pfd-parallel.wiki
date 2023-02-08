@@ -77,7 +77,7 @@ and, as applicable, the papers describing the algorithms which have been used
   ```
 
   ```bash
-  [Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174](https://www.sciencedirect.com/science/article/abs/pii/S0010465521002861)
+  Matthias Heller, Andreas von Manteuffel: MultivariateApart: Generalized partial fractions, Comput. Phys. Commun. 271 (2022) 108174
   ```
 
 * Bibtex Format:
