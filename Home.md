@@ -51,18 +51,23 @@ We provide an example how to use pfd-parallel. We also discuss the options of th
 
 ## How to cite
 
-If you use pfd-parallel in your research, please cite the software package
+If you use pfd-parallel in your research, please cite the software package:
 
 D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [https://github.com/singular-gpispace/pfd-parallel](https://github.com/singular-gpispace/pfd-parallel) (2022). 
 
-and the paper
+and the paper describing the algorithm:
 
+* Citation:
 
+  ```bash
+  Boehm, J., Wittmann, M., Wu, Z. et al. IBP reduction coefficients made simple. J. High Energ. Phys. 2020, 54 (2020). https://doi.org/10.1007/JHEP12(2020)054
+  J. Boehm, M. Wittmann, Z. Wu, Y. Xu, Y. Zhang: IBP reduction coefficients made simple, JHEP (2020) 54, 39 pp
+```
 
-@article{pfd,
-	abstract = {We present an efficient method to shorten the analytic integration-by-parts (IBP) reduction coefficients of multi-loop Feynman integrals. For our approach, we develop an improved version of Leinartas'multivariate partial fraction algorithm, and provide a modern implementation based on the computer algebra system Singular. Furthermore, we observe that for an integral basis with uniform transcendental (UT) weights, the denominators of IBP reduction coefficients with respect to the UT basis are either symbol letters or polynomials purely in the spacetime dimension D. With a UT basis, the partial fraction algorithm is more efficient both with respect to its performance and the size reduction. We show that in complicated examples with existence of a UT basis, the IBP reduction coefficients size can be reduced by a factor of as large as ∼100. We observe that our algorithm also works well for settings without a UT basis.},
+* Bibtex
 
 ```bash
+@article{pfd,
 	author = {Boehm, Janko and Wittmann, Marcel and Wu, Zihao and Xu, Yingxuan and Zhang, Yang},
 	da = {2020/12/09},
 	date-added = {2023-02-08 14:08:48 +0100},
@@ -80,8 +85,6 @@ and the paper
 	year = {2020},
 	Bdsk-Url-1 = {https://doi.org/10.1007/JHEP12(2020)054}}
 ```
-
-D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, [arXiv:2104.06866](https://arxiv.org/abs/2104.06866) (2022)
 
 ## Funding
 
