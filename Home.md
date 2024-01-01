@@ -2,7 +2,7 @@
 
 ## Overview
 
-This package provide a massively parallel framework for partial fraction decomposition of
+This package provides a massively parallel framework for partial fraction decomposition of
 rational functions based on the [Singular/GPI-Space framework](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/).
 
 The implementation is based on a combination of the following two algorithms:
