@@ -8,6 +8,7 @@ write access. In the following, we assume this path is set as the environment va
 
 ```bash
 export software_ROOT=~/singular-gpispace
+export install_ROOT=~/singular-gpispace
 
 ```
 Note, this needs to be set again if you open a new terminal session (preferably set it automatically by adding the line to your .profile file).
