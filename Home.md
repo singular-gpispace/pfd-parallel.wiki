@@ -38,6 +38,8 @@ We also provide an instruction for a manual installation of all components, whic
 
 **[[Installation of pfd‐parallel using Spack]]**
 
+[[Updating pfd‐parallel using Spack]]
+
 [[Appendix: Manual installation from sources]]
 
 ## Example and user guide
