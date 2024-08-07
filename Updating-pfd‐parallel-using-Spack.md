@@ -8,6 +8,16 @@ export software_ROOT=~/singular-gpispace
 
 ```
 
+## Update package descriptions
+
+Make sure that you have the latest packages of the Singular/GPI-Space framework by doing a git pull in the respective directory:
+
+```bash
+git --git-dir=$software_ROOT/spack-packages/.git --work-tree=$software_ROOT/spack-packages pull
+
+```
+
+
 ## Update pfd-parallel:
 ```bash
 spack uninstall pfd-parallel
