@@ -24,3 +24,5 @@ spack uninstall pfd-parallel
 spack install pfd-parallel
 
 ```
+
+Note that this will keep the dependencies of pfd-parallel like Singular, GPI-Space etc, as far as they are still applicable.
