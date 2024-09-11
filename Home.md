@@ -5,6 +5,12 @@
 This package provides a massively parallel framework for partial fraction decomposition of
 rational functions based on the [Singular/GPI-Space framework](https://www.mathematik.uni-kl.de/~boehm/singulargpispace/).
 
+The accompaning paper of pfd-parallel is:
+
+[Dominik Bendle, Janko Boehm, Murray Heymann, Rourou Ma, Mirko Rahn, Lukas Ristau, Marcel Wittmann, Zihao Wu, Hefeng Xu, and Yang Zhang:
+pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, Comput. Phys. Commun. 294 (2024) 108942](https://www.sciencedirect.com/science/article/pii/S0010465523002874)
+
+
 The implementation is based on a combination of the following two algorithms:
 
 1) our approach based on Leinartas' method as described in the paper
