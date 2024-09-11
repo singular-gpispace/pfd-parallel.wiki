@@ -54,7 +54,7 @@ We provide an example how to use pfd-parallel. We also discuss the options of th
 
 [[How to use pfd‐parallel via Docker]]
 
-[[Mathematica Interface]]
+[[How to use pfd‐parallel via the Mathematica Interface]]
 
 [[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
