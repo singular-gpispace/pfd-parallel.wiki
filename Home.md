@@ -91,25 +91,24 @@ If you use pfd-parallel in your research, please cite the software package:
 the corresponding paper
 
 * Bibitem Format:
-
   ```bash
- Dominik Bendle, Janko Boehm, Murray Heymann, Rourou Ma, Mirko Rahn, Lukas Ristau, Marcel Wittmann, Zihao Wu, Hefeng Xu, Yang Zhang, pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, Computer Physics Communications, Volume 294, 2024, 108942. 
+  Dominik Bendle, Janko Boehm, Murray Heymann, Rourou Ma, Mirko Rahn, Lukas Ristau, Marcel Wittmann, Zihao Wu, Hefeng Xu, Yang Zhang:
+  pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, 
+  Comput. Phys. Commun., Volume 294, 2024, 108942. 
   ```
-
 * Bibtex Format:
-
   ```bash
   @article{pfdparallel,
-title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
-journal = {Computer Physics Communications},
-volume = {294},
-pages = {108942},
-year = {2024},
-issn = {0010-4655},
-doi = {https://doi.org/10.1016/j.cpc.2023.108942},
-url = {https://www.sciencedirect.com/science/article/pii/S0010465523002874},
-author = {Dominik Bendle and Janko Boehm and Murray Heymann and Rourou Ma and Mirko Rahn and Lukas Ristau and Marcel Wittmann and Zihao Wu and Hefeng Xu and Yang Zhang},
-}
+    title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
+	journal = {Computer Physics Communications},
+	volume = {294},
+	pages = {108942},
+	year = {2024},
+	issn = {0010-4655},
+	doi = {https://doi.org/10.1016/j.cpc.2023.108942},
+	url = {https://www.sciencedirect.com/science/article/pii/S0010465523002874},
+	author = {Dominik Bendle and Janko Boehm and Murray Heymann and Rourou Ma and Mirko Rahn and Lukas Ristau and Marcel Wittmann and Zihao Wu and Hefeng Xu and Yang Zhang},
+	}
   ```
 
 and, as applicable, the papers describing the algorithms which have been used
