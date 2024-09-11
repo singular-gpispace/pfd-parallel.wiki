@@ -39,7 +39,7 @@ We also provide an instruction for a manual installation of all components, whic
 
 [[Updating pfd‐parallel using Spack]]
 
-[[Installation of pfd‐parallel via a Docker image]]
+[[Installation of pfd‐parallel via downloading a Docker image]]
 
 [[Appendix: Manual installation from sources]]
 
