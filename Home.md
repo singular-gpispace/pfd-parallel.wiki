@@ -75,7 +75,7 @@ If you use pfd-parallel in your research, please cite the software package:
   ```bash
   D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: 
   pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, 
-  https://github.com/singular-gpispace/pfd-parallel (2022). 
+  https://github.com/singular-gpispace/pfd-parallel (2024). 
   ```
 
 * Bibtex Format:
@@ -85,7 +85,7 @@ If you use pfd-parallel in your research, please cite the software package:
 	author = {Boehm, Janko and Heymann, Murray and Ma, Rourou and Rahn, Mirko and Ristau, Lukas and Wittmann, Marcel and Wu, Zihao and Zhang, Yang},
 	title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
 	url = {https://github.com/singular-gpispace/pfd-parallel},
-	year = {2022}}
+	year = {2024}}
   ```
 
 the corresponding paper
