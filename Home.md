@@ -94,7 +94,7 @@ the corresponding paper
   ```bash
   Dominik Bendle, Janko Boehm, Murray Heymann, Rourou Ma, Mirko Rahn, Lukas Ristau, Marcel Wittmann, Zihao Wu, Hefeng Xu, Yang Zhang:
   pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, 
-  Comput. Phys. Commun., Volume 294, 2024, 108942. 
+  Comput. Phys. Commun. 294, 2024, 108942. 
   ```
 * Bibtex Format:
   ```bash
