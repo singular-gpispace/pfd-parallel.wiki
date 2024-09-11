@@ -28,7 +28,6 @@ Our package relies on the Singular/GPI-Space
 Since most useful in applications in high energy physics, the main function of our framework applies the partial fraction decoposition
 function to a specified subset of entries of a two-dimensional array of rational functions.
 
-We also provide a useful tool [pfd-parallel-listnumden-converter](https://github.com/Wu-Zihao/pfd-parallel-listnumden-converter) to convert Mathematica readable files to txt format readable by pfd-parallel.
 ## Installation
 
 To use the framework, it is required to install Singular, GPI-Space,
@@ -55,6 +54,8 @@ We provide an example how to use pfd-parallel. We also discuss the options of th
 [[How to use pfd‐parallel via Docker]]
 
 [[How to use pfd‐parallel via the Mathematica Interface]]
+
+We provide a useful tool [pfd-parallel-listnumden-converter](https://github.com/Wu-Zihao/pfd-parallel-listnumden-converter) to convert Mathematica readable files to txt format readable by pfd-parallel.
 
 [[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
