@@ -93,19 +93,23 @@ the corresponding paper
 * Bibitem Format:
 
   ```bash
-  D. Bendle, J. Boehm, M. Heymann, R. Ma, M. Rahn, L. Ristau, M. Wittmann, Z. Wu, Y. Zhang: 
-  pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, 
-  arXiv:2104.06866 (2022). 
+ Dominik Bendle, Janko Boehm, Murray Heymann, Rourou Ma, Mirko Rahn, Lukas Ristau, Marcel Wittmann, Zihao Wu, Hefeng Xu, Yang Zhang, pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning, Computer Physics Communications, Volume 294, 2024, 108942. 
   ```
 
 * Bibtex Format:
 
   ```bash
-  @misc{pfd,
-	author = {Boehm, Janko and Heymann, Murray and Ma, Rourou and Rahn, Mirko and Ristau, Lukas and Wittmann, Marcel and Wu, Zihao and Zhang, Yang},
-	title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
-	url = {https://arxiv.org/abs/2104.06866},
-	year = {2022}}
+  @article{pfdparallel,
+title = {pfd-parallel, a Singular/GPI-Space package for massively parallel multivariate partial fractioning},
+journal = {Computer Physics Communications},
+volume = {294},
+pages = {108942},
+year = {2024},
+issn = {0010-4655},
+doi = {https://doi.org/10.1016/j.cpc.2023.108942},
+url = {https://www.sciencedirect.com/science/article/pii/S0010465523002874},
+author = {Dominik Bendle and Janko Boehm and Murray Heymann and Rourou Ma and Mirko Rahn and Lukas Ristau and Marcel Wittmann and Zihao Wu and Hefeng Xu and Yang Zhang},
+}
   ```
 
 and, as applicable, the papers describing the algorithms which have been used
