@@ -53,9 +53,9 @@ We provide an example how to use pfd-parallel. We also discuss the options of th
 
 [[How to use pfd‐parallel via Docker]]
 
-[[How to use pfd‐parallel via the Mathematica Interface]]
-
 We provide a useful tool [pfd-parallel-listnumden-converter](https://github.com/Wu-Zihao/pfd-parallel-listnumden-converter) to convert Mathematica readable files to txt format readable by pfd-parallel.
+
+[[How to use pfd‐parallel via the Mathematica Interface]]
 
 [[Appendix: Convenient scripts to run a computation in pfd parallel]]
 
