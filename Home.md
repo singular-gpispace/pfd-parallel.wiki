@@ -22,7 +22,7 @@ IBP reduction coefficients made simple, JHEP 12 (2020) 054, 39pp.](https://link.
 Although applicable in general, its primary aim is the partial fraction
 decomposition of integration-by-parts coefficients and amplitudes in high energy physics.
 
-Our package relies on the Singular/GPI-Space framework
+Our package relies on the Singular/GPI-Space 
 [framework](https://github.com/singular-gpispace/framework).
 
 Since most useful in applications in high energy physics, the main function of our framework applies the partial fraction decoposition
