@@ -143,15 +143,15 @@ and, as applicable, the papers describing the algorithms which have been used
 
   ```bash
   @article{MultivariateApart,
-        title = {MultivariateApart: Generalized partial fractions},
-        journal = {Computer Physics Communications},
-        volume = {271},
-        pages = {108174},
-        year = {2022},
-        issn = {0010-4655},
-        doi = {https://doi.org/10.1016/j.cpc.2021.108174},
-        url = {https://www.sciencedirect.com/science/article/pii/S0010465521002861},
-        author = {Matthias Heller and Andreas {von Manteuffel}}}
+	title = {MultivariateApart: Generalized partial fractions},
+	journal = {Computer Physics Communications},
+	volume = {271},
+	pages = {108174},
+	year = {2022},
+	issn = {0010-4655},
+	doi = {https://doi.org/10.1016/j.cpc.2021.108174},
+	url = {https://www.sciencedirect.com/science/article/pii/S0010465521002861},
+	author = {Matthias Heller and Andreas {von Manteuffel}}}
   ```
 
 ## Funding
