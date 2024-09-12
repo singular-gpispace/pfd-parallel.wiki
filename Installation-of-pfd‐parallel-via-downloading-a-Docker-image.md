@@ -49,7 +49,7 @@ Since we already set up a normal user in the image `ubuntu-for-pfd:latest`, we c
 ```bash
 sudo docker run -it --hostname <hostname> --user <username> ubuntu-for-pfd:latest
 ```
-We also specify a hostname by the option `--hostname` for the container, this would be helpful to set up the ssh service. After that one can install first `spack` and then `pfd-parallel` as instructed in the [pfd-parallel github page](https://github.com/singular-gpispace/pfd-parallel/wiki/Installation-of-pfd%E2%80%90parallel-using-Spack).
+We also specify a hostname by the option `--hostname` for the container, this would be helpful to set up the ssh service. After that one can install first `spack` and then `pfd-parallel` as instructed in the [this page](https://github.com/singular-gpispace/pfd-parallel/wiki/Installation-of-pfd%E2%80%90parallel-using-Spack).
 
 After the installation finished, we can exit the container and remember to commit the changes:
 ```bash
