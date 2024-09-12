@@ -1,3 +1,5 @@
+# (Work In Progress)
+
 Sometimes it is also useful to install pfd-parallel inside a Docker images. 
 
 ## Step 0: Install Docker
@@ -58,13 +60,6 @@ sudo docker commit <container_id> ubuntu-for-pfd:latest
 
 See also: 
 [How to use pfd-parallel via Docker](https://github.com/singular-gpispace/pfd-parallel/wiki/How-to-use-pfd%E2%80%90parallel-via-Docker).
-
-
-
-
-
-
-
 
 
 
