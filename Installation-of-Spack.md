@@ -16,10 +16,21 @@ Spack requires a couple of standard system packages to be present. For example, 
 sudo apt update
 
 ```
+
+For 20.04 LTS and 22.04 LTS do:
+
 ```bash
 sudo apt install build-essential ca-certificates coreutils curl environment-modules gfortran git gpg lsb-release python3 python3-distutils python3-venv unzip zip
 
 ```
+
+From 24.04 LTS do:
+
+```bash
+sudo apt install build-essential ca-certificates coreutils curl environment-modules gfortran git gpg lsb-release python3 python3-setuptools python3-venv unzip zip
+
+```
+
 
 To be able to use spack from the command line, run the setup script:
 ```bash
