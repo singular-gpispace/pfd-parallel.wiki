@@ -46,7 +46,7 @@ Note that Spack can be uninstalled by just deleting its directory and its config
 
 ```bash
 #cd
-#rm -rf $software_ROOT/spack/
-#rm -rf .spack
+#rm $software_ROOT/spack/ -rf
+#rm .spack -rf
 
 ```
